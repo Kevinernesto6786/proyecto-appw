@@ -1,0 +1,138 @@
+/* ====== Dragon Ball Style ====== */
+
+/* Fuente Saiyan */
+@font-face {
+  font-family: 'Saiyan-Sans';
+  src: url('https://cdn.jsdelivr.net/gh/Kaede-no-Ki/fonts@master/Saiyan-Sans.ttf');
+}
+
+body {
+  font-family: 'Saiyan-Sans', Arial, sans-serif;
+  margin: 0;
+  background: radial-gradient(circle at top, #ff8c00, #e65100, #bf360c);
+  color: #fff3e0;
+  text-shadow: 2px 2px 3px #000;
+}
+
+/* Contenedor con aura */
+.container {
+  max-width: 750px;
+  margin: auto;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  backdrop-filter: blur(4px);
+  box-shadow: 0 0 25px #ff9800, inset 0 0 10px #ff6f00;
+  border: 3px solid #ffa726;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Botones estilo Dragon Ball */
+.btn, .btn-primary {
+  padding: 14px 25px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 20px;
+  font-family: 'Saiyan-Sans';
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 0 12px #000;
+  transition: 0.2s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(#0d47a1, #1976d2);
+  color: white;
+  border: 2px solid #bbdefb;
+}
+
+.btn-primary:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 15px #42a5f5;
+}
+
+.btn:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+/* Opciones estilo Ki */
+#options-list li {
+  background: linear-gradient(#ffeb3b, #fbc02d);
+  padding: 14px;
+  border-radius: 12px;
+  margin: 12px 0;
+  cursor: pointer;
+  transition: 0.25s;
+  border: 3px solid #ff9800;
+  list-style: none;
+  font-size: 18px;
+  color: #3e2723;
+  box-shadow: 0 0 10px #ff6f00;
+}
+
+#options-list li:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ffab00;
+}
+
+/* Correcto y incorrecto estilo batalla */
+.correct {
+  background: #76ff03 !important;
+  border-color: #00c853 !important;
+  box-shadow: 0 0 20px #64dd17;
+}
+
+.wrong {
+  background: #ff5252 !important;
+  border-color: #c62828 !important;
+  box-shadow: 0 0 20px #d32f2f;
+}
+
+/* Barra de progreso modo energía */
+#progress-bar {
+  width: 100%;
+  height: 12px;
+  background: #5d4037;
+  border-radius: 10px;
+  margin-top: 12px;
+  border: 2px solid #3e2723;
+}
+
+#progress {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(#ff9800, #ff6f00);
+  border-radius: 10px;
+  transition: width 0.5s;
+  box-shadow: 0 0 10px #ff8f00;
+}
+
+/* Imagen de la pregunta */
+#question-image {
+  width: 100%;
+  max-height: 270px;
+  object-fit: contain;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  border: 3px solid #ff9800;
+  box-shadow: 0 0 18px #ff6f00;
+}
+
+/* Controles */
+.controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 12px;
+}
+
+#timer {
+  font-size: 22px;
+  color: #fffde7;
+  text-shadow: 2px 2px 4px #000;
+}
